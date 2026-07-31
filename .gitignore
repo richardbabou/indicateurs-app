@@ -1,0 +1,9 @@
+#Environnement Python
+__pychache__/
+*.py[cod]
+.venv/
+env/
+
+#Docker & OS
+.DS_Store
+*.log
